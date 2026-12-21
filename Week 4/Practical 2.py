@@ -38,6 +38,7 @@ plt.show()
 above_80 = (scores > 80).mean() * 100
 print(f"% scoring above 80: {above_80:.2f}%")
 
+
 # Percentage scoring below 50
 below_50 = (scores < 50).mean() * 100
 print(f"% scoring below 50: {below_50:.2f}%")

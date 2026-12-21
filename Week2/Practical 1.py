@@ -63,9 +63,7 @@ else:
 
 df = scores
 
-
 df
-
 
 for i, avg in enumerate(Average_score_per_student):
     if avg >= 70:
