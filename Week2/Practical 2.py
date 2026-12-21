@@ -43,7 +43,6 @@ print(normalised_scores)
 # All scores above the overall mean
 above_mean = scores[scores > average_score]
 print("Scores above mean:", above_mean)
-
 # Number of scores above the mean
 count_above_mean = np.sum(scores > average_score)
 print("Number of scores above the mean:", count_above_mean)
