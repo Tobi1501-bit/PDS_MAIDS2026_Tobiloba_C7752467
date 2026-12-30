@@ -1,5 +1,5 @@
 # Part 1; Linear Regression
-# Imporing Libraries
+# Importing Libraries
 import pandas as pd
 import numpy as np
 import matplotlib.pyplot as plt
