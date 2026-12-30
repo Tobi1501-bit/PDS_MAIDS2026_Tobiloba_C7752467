@@ -13,7 +13,7 @@ To introduce the fundamental principles of programming using Python, with a focu
 
 ## List of practicals
 
-| Weeks | Title | What it covers | Notebook |
+| Week | Title | What it covers | Notebook |
 |-----|-------|----------------|----------|
 | Week 1 | Programming for Data Science: Code Quality, Debugging and Development Environment | Introduction to PDS; code formatting; imports; code completion; debugging; scripting and console use. Level 7 emphasis: readable code, error diagnosis and development hygiene. | [Week 1](https://github.com/Tobi1501-bit/PDS_MAIDS2026_Tobiloba_C7752467/tree/dff1c5e3968ec89b39234ab13d2422111322941d/Week%201) |
 | Week 2 | NumPy Data Structures: Arrays, Indexing, Sorting and Efficient Computation | Arrays, indexing, slicing, sorting and masking. Level 7 emphasis: selecting efficient/vectorised approaches and explaining implementation choices | [Week 2](https://github.com/Tobi1501-bit/PDS_MAIDS2026_Tobiloba_C7752467/tree/dff1c5e3968ec89b39234ab13d2422111322941d/Week2) |
@@ -35,10 +35,14 @@ To introduce the fundamental principles of programming using Python, with a focu
 ## Project structure
 
 ```
-python-data-science-practicals/
+Programming-for-data-science-practicals/
 ├── practicals/        # one notebook per practical
-│   ├── 01_python_basics.ipynb
-│   ├── 02_functions_data_structures.ipynb
+│   ├── Week_1_Programming_for_Data_Science
+│   │   ├── Practical_1.py
+│   │   ├── Practical_2.py
+│   ├── Week_2_NumPy_Data_Structures
+│   │   ├── Practical_1.py
+│   │   ├── Practical_2.py
 │   └── ...
 ├── datasets/          # CSV files used in the practicals
 ├── outputs/           # screenshots and saved plots
