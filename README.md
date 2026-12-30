@@ -1,8 +1,3 @@
-# Generated from: yy.ipynb
-# Converted at: 2026-12-30T18:45:08.794Z
-# Next step (optional): refactor into modules & generate tests with RunCell
-# Quick start: pip install runcell
-
 # Python Programming for Data Science: Practical File
 
 A collection of hands-on practicals that take Python from the basics through data cleaning, analysis, visualization and a first machine learning model.
