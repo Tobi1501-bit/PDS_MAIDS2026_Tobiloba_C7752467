@@ -1,55 +1,93 @@
-# Project Title
+# Python Programming for Data Science: Practical File
 
-One sentence on what the project does.
+A collection of hands-on practicals that take Python from the basics through data cleaning, analysis, visualization and a first machine learning model.
 
-- **Course / subject:** 
-- **Submitted by:** Name (roll no.)
-- **Guide / teacher:** 
-- **Institution:** 
-- **Date:** 
+- **Course:** Programming for Data Science
+- **Submitted by:** c7752467
+- **Institution:** College or university name
+- **Academic year:** 2026/2027
 
 ## Aim
-What this practical sets out to build or demonstrate, in two or three sentences.
 
-## Features
-- Main thing it does
-- Another thing it does
-- A third thing
+To build practical skill in Python for data science by working through exercises on programming fundamentals, NumPy, Pandas, data cleaning, visualization, statistics and basic machine learning.
+
+## List of practicals
+
+| No. | Title | What it covers | Notebook |
+|-----|-------|----------------|----------|
+| Week1 | Programming for Data Science: Code Quality, Debugging and Development Environment | Introduction to PDS; code formatting; imports; code completion; debugging; scripting and console use. Level 7 emphasis: readable code, error diagnosis and development hygiene. | [01_python_basics](practicals/01_python_basics.ipynb) |
+| Week2 | NumPy Data Structures: Arrays, Indexing, Sorting and Efficient Computation | Arrays, indexing, slicing, sorting and masking. Level 7 emphasis: selecting efficient/vectorised approaches and explaining implementation choices | [02_functions_data_structures](practicals/02_functions_data_structures.ipynb) |
+| Week3 | Pandas Data Manipulation: DataFrames, Querying, Indexing and Resampling | DataFrames, selection, slicing, indexing, querying and resampling. Level 7 emphasis: data quality, efficient manipulation and reproducible workflows | [03_numpy_arrays](practicals/03_numpy_arrays.ipynb) |
+| Week4 | Exploratory Data Analysis: Statistical Summaries, Distributions and Relationships | Central tendency, descriptive statistics and EDA. Extend existing activities to distributions, correlation, visualisation and interpretation of patterns. | [04_pandas_basics](practicals/04_pandas_basics.ipynb) |
+| Week6 | Data Acquisition and File Handling: CSV/JSON, Validation and Workflow Automation | Loading and writing data using pandas and related tools. Add validation, structured file handling and simple automation of repetitive data-processing tasks. | [05_data_cleaning](practicals/05_data_cleaning.ipynb) |
+| Week7 | Modular Programming and Object-Oriented Design: Functions, Classes and Reuse| Functions, parameters, scope, classes, objects and constructors. Level 7 emphasis: encapsulation, modularity, reuse and software hygiene. | [06_data_manipulation](practicals/06_data_manipulation.ipynb) |
+| Week8 | Data Mining Foundations: Feature Preparation, Pattern Discovery and Introductory Algorithms | Retain the existing introductory ML activities while reframing them within data mining. Introduce feature preparation and an appropriate introductory technique such as clustering; consider pattern discovery/anomaly detection where appropriate. | [07_data_visualization](practicals/07_data_visualization.ipynb) |
+| Week9 | Reproducible Python Solutions: Testing, Packaging, Environments and Serialization | Model serialization and packaging. Extend with unit-testing concepts, error handling, reproducible environments, notebooks versus scripts, logging and version-control awareness. | [08_descriptive_statistics](practicals/08_descriptive_statistics.ipynb) |
+| Week10 | From Data Workflow to Application: GUI, Deployment and Reusable Automation | Existing GUI/model deployment activity retained. Emphasise modular application structure, reusable components and automation of an end-to-end data workflow. | [09_eda](practicals/09_eda.ipynb) |
+
 
 ## Tech stack
-- **Language:** 
-- **Libraries / frameworks:** 
-- **Tools / hardware:** 
+
+- **Language:** Python 3.11 or later
+- **Libraries:** NumPy, Pandas, Matplotlib, Seaborn, scikit-learn
+- **Environment:** Jupyter Notebook (VS Code and Google Colab also work)
 
 ## Project structure
+
 ```
-project-name/
-├── src/          # source code
-├── data/         # input files, datasets
-├── docs/         # screenshots, report
+python-data-science-practicals/
+├── practicals/        # one notebook per practical
+│   ├── 01_python_basics.ipynb
+│   ├── 02_functions_data_structures.ipynb
+│   └── ...
+├── datasets/          # CSV files used in the practicals
+├── outputs/           # screenshots and saved plots
 └── README.md
 ```
 
 ## Getting started
-**Requirements:** e.g. Python 3.10+
 
 ```bash
 git clone <repo-url>
-cd project-name
-<install command>
-<run command>
+cd python-data-science-practicals
+
+python -m venv venv
+source venv/bin/activate        # Windows: venv\Scripts\activate
+
+pip install numpy pandas matplotlib seaborn scikit-learn jupyter
+jupyter notebook
 ```
 
-## Usage
-Show a sample input and the output it produces, plus a screenshot.
+Open any file in `practicals/` and choose **Run All**. The notebooks read their data from the `datasets/` folder, so keep the structure shown above. You can also upload a notebook to Google Colab and run it there with no installation.
 
-![Screenshot](docs/screenshot.png)
+## Datasets
 
-## Results and conclusion
-What you built or found, and what it shows.
+Note the source of each dataset you use, for example:
+
+- `iris.csv`: Iris flower measurements (UCI Machine Learning Repository)
+- `titanic.csv`: passenger records (Kaggle)
+
+## Sample output
+
+![Scatter plot from Practical 7](outputs/practical_07_scatter.png)
+
+## Learning outcomes
+
+- Write clear Python programs using functions and built-in data structures
+- Load, clean and transform data with NumPy and Pandas
+- Create visualizations that communicate findings
+- Summarize a dataset with descriptive statistics and exploratory analysis
+- Build and evaluate a simple machine learning model
 
 ## References
-- Textbook, website or documentation you used
+
+- Python documentation: https://docs.python.org/3/
+- NumPy documentation: https://numpy.org/doc/
+- pandas documentation: https://pandas.pydata.org/docs/
+- Matplotlib documentation: https://matplotlib.org/stable/
+- scikit-learn documentation: https://scikit-learn.org/stable/
+- Course textbook / lab manual
 
 ## License
-e.g. MIT, or "For academic use"
+
+For academic use.
