@@ -9,14 +9,14 @@ A collection of hands-on practicals that take Python from the basics through dat
 
 ## Aim
 
-To build practical skill in Python for data science by working through exercises on programming fundamentals, NumPy, Pandas, data cleaning, visualization, statistics and basic machine learning.
+To introduce the fundamental principles of programming using Python, with a focus on data structures, algorithms, object-oriented programming and data mining techniques. It develops practical coding skills essential for data manipulation, analysis and implementation of data science and data mining workflows.
 
 ## List of practicals
 
-| No. | Title | What it covers | Notebook |
+| Week | Title | What it covers | Notebook |
 |-----|-------|----------------|----------|
-| Week1 | Programming for Data Science: Code Quality, Debugging and Development Environment | Introduction to PDS; code formatting; imports; code completion; debugging; scripting and console use. Level 7 emphasis: readable code, error diagnosis and development hygiene. | [01_python_basics](practicals/01_python_basics.ipynb) |
-| Week2 | NumPy Data Structures: Arrays, Indexing, Sorting and Efficient Computation | Arrays, indexing, slicing, sorting and masking. Level 7 emphasis: selecting efficient/vectorised approaches and explaining implementation choices | [02_functions_data_structures](practicals/02_functions_data_structures.ipynb) |
+| Week1 | Programming for Data Science: Code Quality, Debugging and Development Environment | Introduction to PDS; code formatting; imports; code completion; debugging; scripting and console use. Level 7 emphasis: readable code, error diagnosis and development hygiene. | 11 |
+| Week2 | NumPy Data Structures: Arrays, Indexing, Sorting and Efficient Computation | Arrays, indexing, slicing, sorting and masking. Level 7 emphasis: selecting efficient/vectorised approaches and explaining implementation choices | Week2 |
 | Week3 | Pandas Data Manipulation: DataFrames, Querying, Indexing and Resampling | DataFrames, selection, slicing, indexing, querying and resampling. Level 7 emphasis: data quality, efficient manipulation and reproducible workflows | [03_numpy_arrays](practicals/03_numpy_arrays.ipynb) |
 | Week4 | Exploratory Data Analysis: Statistical Summaries, Distributions and Relationships | Central tendency, descriptive statistics and EDA. Extend existing activities to distributions, correlation, visualisation and interpretation of patterns. | [04_pandas_basics](practicals/04_pandas_basics.ipynb) |
 | Week6 | Data Acquisition and File Handling: CSV/JSON, Validation and Workflow Automation | Loading and writing data using pandas and related tools. Add validation, structured file handling and simple automation of repetitive data-processing tasks. | [05_data_cleaning](practicals/05_data_cleaning.ipynb) |
@@ -28,9 +28,9 @@ To build practical skill in Python for data science by working through exercises
 
 ## Tech stack
 
-- **Language:** Python 3.11 or later
+- **Language:** Python
 - **Libraries:** NumPy, Pandas, Matplotlib, Seaborn, scikit-learn
-- **Environment:** Jupyter Notebook (VS Code and Google Colab also work)
+- **Environment:** Pycharm
 
 ## Project structure
 
