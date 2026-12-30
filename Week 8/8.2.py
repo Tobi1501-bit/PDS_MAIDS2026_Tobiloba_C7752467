@@ -55,4 +55,3 @@ plt.show()
 
 #Make prediction
 model.predict([[7.5]])
-
